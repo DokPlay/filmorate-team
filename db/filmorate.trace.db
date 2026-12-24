@@ -534,8 +534,8 @@ Column "KEY_SEQ" not found [42122-232]
 	at org.jkiss.dbeaver.model.runtime.AbstractJob.run(AbstractJob.java:119)
 	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
 2025-11-18 01:53:01.561040+03:00 database: flush
-org.h2.message.DbException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Dimon/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]"
-General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Dimon/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]" [50000-224]
+org.h2.message.DbException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: %USERPROFILE%/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: %USERPROFILE%/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]" [50000-224]
 	at org.h2.message.DbException.get(DbException.java:212)
 	at org.h2.message.DbException.convert(DbException.java:407)
 	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
@@ -587,12 +587,12 @@ General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Di
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
 	at ru.yourteam.filmorate.FilmorateApplication.main(FilmorateApplication.java:9)
-Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Dimon/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]"
-General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Dimon/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]" [50000-224]
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: %USERPROFILE%/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: %USERPROFILE%/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]" [50000-224]
 	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
 	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
 	... 51 more
-Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Dimon/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: %USERPROFILE%/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]
 	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
 	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
 	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
@@ -600,8 +600,8 @@ Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Dimon/I
 	at org.h2.mvstore.MVStore.<init>(MVStore.java:286)
 	... 45 more
 2025-11-18 01:53:02.663830+03:00 database: flush
-org.h2.message.DbException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Dimon/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]"
-General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Dimon/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]" [50000-224]
+org.h2.message.DbException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: %USERPROFILE%/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: %USERPROFILE%/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]" [50000-224]
 	at org.h2.message.DbException.get(DbException.java:212)
 	at org.h2.message.DbException.convert(DbException.java:407)
 	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
@@ -649,12 +649,12 @@ General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Di
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
 	at ru.yourteam.filmorate.FilmorateApplication.main(FilmorateApplication.java:9)
-Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Dimon/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]"
-General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Dimon/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]" [50000-224]
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Внутренняя ошибка: "org.h2.mvstore.MVStoreException: The file is locked: %USERPROFILE%/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: %USERPROFILE%/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]" [50000-224]
 	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
 	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
 	... 47 more
-Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Dimon/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: %USERPROFILE%/IdeaProjects/filmorate-team/db/filmorate.mv.db [2.2.224/7]
 	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
 	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
 	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
